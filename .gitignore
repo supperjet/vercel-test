@@ -1,7 +1,4 @@
 /node_modules
 /dist
-.open-next
-.next
-.wrangler
 AGENTS.md
 CLAUDE.md
