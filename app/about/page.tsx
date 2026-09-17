@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "关于我们",
+  title: "关于我们ggg",
   description: "了解山海旅行的品牌故事、价值观与团队。",
 };
 
@@ -47,7 +47,7 @@ export default function AboutPage() {
             关于我们
           </p>
           <h1 className="mt-3 text-3xl font-bold tracking-tight sm:text-5xl">
-            山海之间，连接人与世界
+            山海之间，连接人与世界，123
           </h1>
           <p className="mt-4 max-w-2xl text-teal-50/90">
             山海旅行成立于 2014 年，是一家专注深度与定制旅行的品牌。
