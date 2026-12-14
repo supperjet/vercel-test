@@ -84,16 +84,16 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
                 联系我们
               </h3>
               <ul className="mt-4 space-y-2.5 text-sm text-stone-400">
-                <li>📞 400-800-2014</li>
-                <li>✉️ hello@shanhai.travel</li>
-                <li>📍 上海市徐汇区龙腾大道 288 号</li>
+                {/* <li>📞 400-800-2014</li> */}
+                <li>support@finerhours.com</li>
+                {/* <li>📍 上海市徐汇区龙腾大道 288 号</li> */}
               </ul>
             </div>
           </div>
 
           <div className="border-t border-white/10">
             <div className="mx-auto flex max-w-6xl flex-col items-center justify-between gap-2 px-5 py-6 text-xs text-stone-500 sm:flex-row">
-              <span>© {new Date().getFullYear()} 山海旅行 SHANHAI JOURNEYS. 保留所有权利。</span>
+              <span>© {new Date().getFullYear()} Finer Hours Global Universal Co. Limited 保留所有权利。</span>
               <span>去看更远的世界 🌏</span>
             </div>
           </div>
